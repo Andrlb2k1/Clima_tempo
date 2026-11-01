@@ -1,4 +1,4 @@
-Site que mostra a previsão do tempo de qualquer cidade, feito com HTML, CSS e JavaScript. Possui IA integrada, utiliza uma API e entende comandos de voz.
+Aplicação web que mostra a previsão do tempo de qualquer cidade, feito com HTML, CSS e JavaScript. Possui IA integrada, utiliza uma API e entende comandos de voz.
 
 Links:
 
